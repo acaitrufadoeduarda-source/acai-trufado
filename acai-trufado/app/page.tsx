@@ -301,9 +301,9 @@ export default function Home() {
                 4 etapas,<br />1 pote perfeito
               </h2>
             </div>
-            <Link href="/pedido" style={{ fontFamily: "var(--font-mono)", fontSize: "0.7rem", letterSpacing: "0.15em", color: C.pinkLight, textDecoration: "none", textTransform: "uppercase" }}>
+            <button onClick={() => setShowForm(true)} style={{ fontFamily: "var(--font-mono)", fontSize: "0.7rem", letterSpacing: "0.15em", color: C.pinkLight, textDecoration: "none", textTransform: "uppercase", background: "none", border: "none", cursor: "pointer" }}>
               Começar agora →
-            </Link>
+            </button>
           </div>
 
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: "1rem" }}>
@@ -393,9 +393,9 @@ export default function Home() {
           <span style={{ fontFamily: "var(--font-mono)", fontSize: "0.62rem", color: C.gold, letterSpacing: "0.14em" }}>TRUFADO</span>
         </div>
         <span style={{ fontFamily: "var(--font-mono)", fontSize: "0.6rem", letterSpacing: "0.12em", color: C.textSoft, textTransform: "uppercase" }}>© 2025 Eduarda Almeida · Todos os direitos reservados</span>
-        <Link href="/admin" style={{ fontFamily: "var(--font-mono)", fontSize: "0.6rem", letterSpacing: "0.12em", color: C.textSoft, textDecoration: "none", textTransform: "uppercase", transition: "color 0.2s" }} onMouseEnter={(e) => (e.currentTarget.style.color = C.pinkLight)} onMouseLeave={(e) => (e.currentTarget.style.color = C.textSoft)}>
+        <a href="/admin.html" style={{ fontFamily: "var(--font-mono)", fontSize: "0.6rem", letterSpacing: "0.12em", color: C.textSoft, textDecoration: "none", textTransform: "uppercase", transition: "color 0.2s" }} onMouseEnter={(e) => (e.currentTarget.style.color = C.pinkLight)} onMouseLeave={(e) => (e.currentTarget.style.color = C.textSoft)}>
           Admin →
-        </Link>
+        </a>
       </footer>
 
       {/* ── MODAIS ────────────────────────────────────────────── */}
