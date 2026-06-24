@@ -521,7 +521,7 @@ function buildCard(order) {
 /* ════════════════════════════════════════════════════════════
    WHATSAPP — monta mensagem e abre wa.me
 ════════════════════════════════════════════════════════════ */
-const SITE_URL = 'http://localhost:5500'; // trocar pelo domínio real na Vercel
+const SITE_URL = 'https://acai-trufado-2i27727z5-vitorum4.vercel.app';
 
 function abrirWhatsApp(order, tipo) {
   const phone = (order.customerPhone || '').replace(/\D/g, '');
