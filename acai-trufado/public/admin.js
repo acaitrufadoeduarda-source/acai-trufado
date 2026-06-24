@@ -55,7 +55,7 @@ let openGpsId    = null;
 /* ── Elementos de tela ───────────────────────────────────────── */
 const screenLogin    = document.getElementById('screen-login');
 const screenMain     = document.getElementById('screen-main');
-const pinInput       = document.getElementById('pin-input');
+const _pinInputLegacy = document.getElementById('pin-input');
 const pinError       = document.getElementById('pin-error');
 const btnLogin       = document.getElementById('btn-login');
 const btnRefresh     = document.getElementById('btn-refresh');
