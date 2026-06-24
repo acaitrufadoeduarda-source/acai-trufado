@@ -1,0 +1,16 @@
+{
+  "name": "Açaí Trufado — Eduarda",
+  "short_name": "Açaí Trufado",
+  "description": "Monte seu açaí perfeito com cremes trufados artesanais.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020408",
+  "theme_color": "#020408",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["food", "shopping"],
+  "lang": "pt-BR"
+}

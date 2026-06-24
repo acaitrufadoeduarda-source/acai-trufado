@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "acai-static",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", ".", "--listen", "3001", "--no-clipboard"],
+      "port": 3001,
+      "autoPort": false
+    },
+    {
+      "name": "acai-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "acai-trufado"],
+      "port": 3000,
+      "autoPort": false
+    }
+  ]
+}

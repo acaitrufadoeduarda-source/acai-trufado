@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  /* Extraídas diretamente da logo da Eduarda */
+  --deep-space: #160230;      /* roxo escuro profundo da logo */
+  --void:       #0c011e;      /* fundo mais profundo */
+  --nebula:     #2e0a55;      /* roxo violeta médio dos cards */
+  --primary:    #e91e8c;      /* rosa quente dos corações/banner da logo */
+  --primary-dim: #b8166e;
+  --primary-glow: rgba(233, 30, 140, 0.3);
+  --gold:       #f5a623;      /* dourado quente de "Trufado" na logo */
+  --gold-light: #ffd166;
+  --choc:       #5c2d0a;      /* chocolate belga dos produtos */
+  --glass-bg:   rgba(46, 10, 85, 0.55);
+  --glass-border: rgba(233, 30, 140, 0.18);
+  --glass-shine:  rgba(255, 150, 210, 0.07);
+  --text-muted:   rgba(230, 185, 255, 0.72);
+  --text-soft:    rgba(220, 170, 255, 0.5);
+  --pink-light:   #f9a8d4;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--deep-space);
+  color: #fff;
+  font-family: 'Space Grotesk', sans-serif;
+  overflow-x: hidden;
+}
+
+::selection { background: var(--primary); color: #fff; }
+
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: var(--void); }
+::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 2px; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-12px); }
+}
+
+@keyframes pulse-ring {
+  0%   { transform: scale(0.85); opacity: 0.8; }
+  100% { transform: scale(2.2);  opacity: 0; }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+
+@keyframes pop-in {
+  0%   { opacity: 0; transform: scale(0.88) translateY(16px); }
+  100% { opacity: 1; transform: scale(1)    translateY(0); }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.15; transform: scale(0.7) rotate(0deg);   }
+  50%       { opacity: 1;    transform: scale(1.3) rotate(20deg);  }
+}
